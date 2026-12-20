@@ -80,7 +80,7 @@ shape it with Move, Clay and Smooth brushes and masks, then export STL in millim
 <h2>What you get</h2>
 <div class="grid">
 <div class="card"><h3>Free</h3><ul><li>Sculpting with all brushes and masks</li><li>Symmetry, undo / redo, subdivision</li>
-<li>Save and open editable .figureforge projects</li><li>Import STL</li></ul></div>
+<li>Save and open editable .figureforge projects</li><li>Import STL</li><li><b>STL export free for the first 7 days</b></li></ul></div>
 <div class="card"><h3>Full version</h3><p class="price">{PRICE_KRW}</p><p>One-time purchase, no subscription.
 Unlocks STL export: the selected part, or every visible part at once.</p></div>
 <div class="card"><h3>How the license works</h3><p>After payment you receive a license key by e-mail. Paste it into
@@ -89,7 +89,7 @@ Help &gt; Enter license key. It is checked on your PC without an internet connec
 
 <h2>Pricing</h2>
 <p>Full version: <b>{PRICE_KRW}</b>, one-time payment. Checkout shows the price in your local currency, with any sales tax or VAT
-for your country included. The free download has no time limit; only STL export needs the full version.</p>
+for your country included. The free download has no time limit. STL export is included free for the first 7 days; after that it needs the full version.</p>
 <p class="muted">Payments are processed by Paddle.com, our online reseller and Merchant of Record. See the
 <a href="refund/">refund policy</a> (30 days, no questions asked).</p>
 
@@ -112,7 +112,7 @@ Move·Clay·Smooth 브러시와 마스크로 다듬고, mm 단위 STL로 내보�
 <h2>무엇을 쓸 수 있나요</h2>
 <div class="grid">
 <div class="card"><h3>무료</h3><ul><li>모든 브러시와 마스크로 조형</li><li>대칭, 실행 취소·다시 실행, 서브디비전</li>
-<li>편집용 .figureforge 프로젝트 저장·열기</li><li>STL 가져오기</li></ul></div>
+<li>편집용 .figureforge 프로젝트 저장·열기</li><li>STL 가져오기</li><li><b>처음 7일은 STL 내보내기도 무료</b></li></ul></div>
 <div class="card"><h3>정식 버전</h3><p class="price">{PRICE_KRW}</p><p>한 번 결제, 구독 아님.
 STL 내보내기(선택한 파츠 또는 보이는 파츠 전체)가 열립니다.</p></div>
 <div class="card"><h3>라이선스 키</h3><p>결제하면 메일로 라이선스 키를 받습니다. 앱의 도움말 &gt; 라이선스 키 입력에
@@ -121,7 +121,7 @@ STL 내보내기(선택한 파츠 또는 보이는 파츠 전체)가 열립니�
 
 <h2>가격</h2>
 <p>정식 버전 <b>{PRICE_KRW}</b>, 한 번 결제입니다. 결제 화면에는 사는 나라의 통화와 세금(부가세 등)이 포함된 금액이 표시됩니다.
-무료 다운로드는 기간 제한이 없고, STL 내보내기만 정식 버전이 필요합니다.</p>
+무료 다운로드는 기간 제한이 없습니다. STL 내보내기는 처음 7일 동안 무료로 쓸 수 있고, 그다음부터 정식 버전이 필요합니다.</p>
 <p class="muted">결제는 온라인 리셀러이자 판매 대행사(Merchant of Record)인 Paddle.com이 처리합니다.
 <a href="../refund/">환불정책</a>(30일 이내 이유 없이 환불)을 확인하세요.</p>
 
@@ -144,8 +144,8 @@ Paddle provides all customer service inquiries and handles returns. Paddle's buy
 <li>One license is for one person. You may use it on all Windows PCs that you personally use, for personal or commercial work.</li>
 <li>You may not share, sell or publish your license key. Keys that are shared publicly or refunded may be blocked in later versions.</li>
 <li>Models you make with the app, and the STL files you export, belong to you.</li></ul>
-<h2>3. The free version</h2><p>The app can be downloaded and used for sculpting and saving projects without payment and without a time limit.
-STL export requires the full version.</p>
+<h2>3. The free version and the trial</h2><p>The app can be downloaded and used for sculpting and saving projects without payment and without a time limit.
+STL export is free for 7 days from the first start on a PC; after that it requires the full version.</p>
 <h2>4. Updates and support</h2><p>Your key keeps working with updates of FigureForge Studio for Windows version 1.x. Questions: {CONTACT}.</p>
 <h2>5. No warranty</h2><p>The app is provided as is. Check exported models in your slicer before printing. To the extent permitted by law,
 we are not liable for indirect damages or failed prints. Nothing here limits rights you have under consumer law in your country.</p>
@@ -160,7 +160,7 @@ we are not liable for indirect damages or failed prints. Nothing here limits rig
 <li>라이선스 하나는 한 사람용입니다. 본인이 쓰는 모든 Windows PC에서 개인·상업 작업에 쓸 수 있습니다.</li>
 <li>라이선스 키를 공유·판매·공개하면 안 됩니다. 공개적으로 퍼진 키나 환불된 키는 이후 버전에서 막힐 수 있습니다.</li>
 <li>앱으로 만든 모델과 내보낸 STL 파일의 권리는 사용자에게 있습니다.</li></ul>
-<h2>3. 무료 버전</h2><p>앱은 결제 없이 기간 제한 없이 내려받아 조형과 프로젝트 저장에 쓸 수 있습니다. STL 내보내기에는 정식 버전이 필요합니다.</p>
+<h2>3. 무료 버전과 체험 기간</h2><p>앱은 결제 없이 기간 제한 없이 내려받아 조형과 프로젝트 저장에 쓸 수 있습니다. STL 내보내기는 PC에서 처음 실행한 때부터 7일 동안 무료이며, 그다음에는 정식 버전이 필요합니다.</p>
 <h2>4. 업데이트와 문의</h2><p>키는 FigureForge Studio for Windows 1.x 업데이트에서도 계속 쓸 수 있습니다. 문의: {CONTACT}</p>
 <h2>5. 보증의 한계</h2><p>앱은 있는 그대로 제공됩니다. 출력 전에 내보낸 모델을 슬라이서에서 확인하세요. 법이 허용하는 범위에서 간접 손해나 출력 실패에 대해
 책임지지 않습니다. 이 조항은 사용자 나라의 소비자 법에 따른 권리를 제한하지 않습니다.</p>
@@ -192,7 +192,7 @@ def privacy():
 <h1>Privacy Notice</h1><p class="muted">Last updated {UPDATED}</p>
 <p>This notice explains what personal data {SELLER} ("we") handles for FigureForge Studio for Windows.</p>
 <h2>The app</h2><p>The app does not collect analytics, does not track you, and does not need an internet connection.
-Your projects, settings and license key are stored only on your PC (in %APPDATA%\\FigureForgeStudio).</p>
+Your projects, settings, license key and the start date of the 7-day trial are stored only on your PC (in %APPDATA%\\FigureForgeStudio and the Windows registry).</p>
 <h2>Purchases</h2><p>Paddle.com, our Merchant of Record, processes your payment and handles your payment details under its own
 privacy policy (<a href="https://www.paddle.com/legal/privacy">paddle.com/legal/privacy</a>). We never see your card details.
 Paddle shares with us your name, e-mail address, country and order details so that we can send your license key,
@@ -204,8 +204,8 @@ GitHub may log technical data such as IP addresses for security (<a href="https:
 <hr>
 <h1>개인정보처리방침</h1><p class="muted">최종 수정 {UPDATED}</p>
 <p>이 방침은 {SELLER}(이하 "판매자")가 FigureForge Studio for Windows와 관련해 처리하는 개인정보를 설명합니다.</p>
-<h2>앱</h2><p>앱은 사용 통계를 모으지 않고, 사용자를 추적하지 않으며, 인터넷 연결이 필요 없습니다. 프로젝트·설정·라이선스 키는
-사용자 PC(%APPDATA%\\FigureForgeStudio)에만 저장됩니다.</p>
+<h2>앱</h2><p>앱은 사용 통계를 모으지 않고, 사용자를 추적하지 않으며, 인터넷 연결이 필요 없습니다. 프로젝트·설정·라이선스 키와 7일 체험 시작일은
+사용자 PC(%APPDATA%\\FigureForgeStudio와 Windows 레지스트리)에만 저장됩니다.</p>
 <h2>구매</h2><p>결제는 판매 대행사 Paddle.com이 자체 개인정보처리방침
 (<a href="https://www.paddle.com/legal/privacy">paddle.com/legal/privacy</a>)에 따라 처리하며, 판매자는 카드 정보를 보지 않습니다.
 라이선스 키 발송, 문의 응대, 환불 처리를 위해 Paddle이 이름·이메일·국가·주문 정보를 판매자에게 전달합니다. 이름은 라이선스 키에 기록됩니다.</p>
