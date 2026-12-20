@@ -11,8 +11,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 
 # ---- fill in before publishing --------------------------------------------------------------
-SELLER = "[판매자 이름 / Seller name]"     # must match the name on the Paddle account
-CONTACT = "[contact e-mail]"               # public support address for buyers
+SELLER = "SEUNGWON SHIN"     # must match the name on the Paddle account
+CONTACT = "brianshin2004@icloud.com"               # public support address for buyers
 UPDATED = "2026-12-21"
 PRICE_KRW = "₩15,000"
 BUY_URL = ""        # Paddle checkout link, once the account is approved
@@ -49,7 +49,7 @@ def page(path, title, desc, lang, body, alt=None):
     foot_links = (f'<a href="{up}terms/">{"이용약관" if ko else "Terms"}</a>'
                   f'<a href="{up}refund/">{"환불정책" if ko else "Refund policy"}</a>'
                   f'<a href="{up}privacy/">{"개인정보처리방침" if ko else "Privacy"}</a>')
-    contact = f'{"문의" if ko else "Contact"}: {CONTACT}'
+    contact = f'{"문의" if ko else "Contact"}: <a href="mailto:{CONTACT}">{CONTACT}</a>'
     html = f"""<!doctype html>
 <html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{title}</title><meta name="description" content="{desc}">
